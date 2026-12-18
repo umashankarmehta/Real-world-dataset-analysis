@@ -1,0 +1,52 @@
+order_id,order_date,region,category,product,units_sold,unit_price,discount,sales_channel,customer_rating
+T1001,2025-01-04,North,Electronics,Wireless Mouse,12,650,0.05,Online,4.5
+T1002,2025-01-07,South,Furniture,Office Chair,3,5200,0.10,Store,4.2
+T1003,2025-01-11,East,Electronics,Keyboard,8,1250,0.00,Online,4.0
+T1004,2025-01-15,West,Stationery,Notebook Pack,25,180,0.05,Store,4.4
+T1005,2025-02-02,North,Furniture,Study Table,2,7800,0.12,Online,4.7
+T1006,2025-02-08,South,Stationery,Pen Set,30,120,0.00,Store,3.9
+T1007,2025-02-14,East,Electronics,USB Hub,10,900,0.08,Online,4.1
+T1008,2025-02-19,West,Furniture,Bookshelf,2,4600,0.10,Online,4.3
+T1009,2025-03-03,North,Electronics,Monitor,4,11500,0.15,Online,4.8
+T1010,2025-03-09,South,Stationery,Marker Set,18,250,0.00,Store,4.0
+T1011,2025-03-13,East,Furniture,Office Desk,2,6900,0.10,Store,4.2
+T1012,2025-03-21,West,Electronics,Webcam,5,3200,0.05,Online,4.6
+T1013,2025-04-02,North,Stationery,File Folder,20,90,0.00,Store,3.8
+T1014,2025-04-08,South,Electronics,Headphones,6,2400,0.10,Online,4.5
+T1015,2025-04-17,East,Stationery,Notebook Pack,15,180,0.05,Store,4.1
+T1016,2025-04-25,West,Furniture,Office Chair,4,5200,0.12,Online,4.4
+T1017,2025-05-05,North,Electronics,Keyboard,9,1250,0.00,Store,4.2
+T1018,2025-05-12,South,Furniture,Study Table,1,7800,0.08,Online,4.6
+T1019,2025-05-20,East,Electronics,Wireless Mouse,14,650,0.05,Online,4.3
+T1020,2025-05-27,West,Stationery,Pen Set,35,120,0.00,Store,4.0
+T1021,2025-06-03,North,Furniture,Bookshelf,3,4600,0.10,Online,4.5
+T1022,2025-06-10,South,Electronics,Monitor,2,11500,0.12,Store,4.7
+T1023,2025-06-18,East,Stationery,Marker Set,22,250,0.00,Store,4.1
+T1024,2025-06-24,West,Electronics,USB Hub,11,900,0.05,Online,4.2
+T1025,2025-07-02,North,Electronics,Webcam,3,3200,0.10,Online,4.6
+T1026,2025-07-09,South,Stationery,File Folder,28,90,0.00,Store,3.7
+T1027,2025-07-15,East,Furniture,Office Desk,1,6900,0.15,Online,4.4
+T1028,2025-07-23,West,Furniture,Office Chair,2,5200,0.08,Store,4.3
+T1029,2025-08-04,North,Stationery,Notebook Pack,30,180,0.05,Store,4.2
+T1030,2025-08-11,South,Electronics,Headphones,7,2400,0.10,Online,4.6
+T1031,2025-08-19,East,Electronics,Monitor,3,11500,0.12,Online,4.8
+T1032,2025-08-26,West,Stationery,Pen Set,24,120,0.00,Store,4.0
+T1033,2025-09-03,North,Furniture,Study Table,2,7800,0.10,Online,4.7
+T1034,2025-09-10,South,Electronics,Keyboard,10,1250,0.05,Store,4.1
+T1035,2025-09-16,East,Stationery,Marker Set,16,250,0.00,Store,
+T1036,2025-09-24,West,Electronics,Webcam,4,3200,0.08,Online,4.5
+T1037,2025-10-05,North,Electronics,Wireless Mouse,,650,0.05,Online,4.4
+T1038,2025-10-12,South,Furniture,Bookshelf,2,4600,0.10,Online,4.3
+T1039,2025-10-20,East,Stationery,File Folder,32,90,0.00,Store,3.9
+T1040,2025-10-28,West,Furniture,Office Desk,2,6900,0.12,Online,4.6
+T1041,2025-11-04,North,Electronics,Headphones,5,2400,0.10,Online,4.6
+T1042,2025-11-11,South,Stationery,Notebook Pack,18,180,0.05,Store,4.1
+T1043,2025-11-19,East,Furniture,Office Chair,3,5200,0.08,Online,4.4
+T1044,2025-11-26,West,Electronics,USB Hub,13,900,0.00,Store,4.2
+T1045,2025-12-03,North,Furniture,Office Desk,1,6900,0.10,Online,4.7
+T1046,2025-12-10,South,Electronics,Monitor,2,11500,0.15,Online,4.8
+T1047,2025-12-17,East,Stationery,Pen Set,26,120,0.00,Store,4.0
+T1048,2025-12-22,West,Electronics,Keyboard,8,1250,0.05,Online,4.3
+T1001,2025-01-04,North,Electronics,Wireless Mouse,12,650,0.05,Online,4.5
+,2025-12-28,North,Electronics,Unknown,1,500,0.00,Online,4.0
+T1050,2025-12-29,South,Furniture,Office Chair,-2,5200,0.10,Store,4.1

@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env.local
+.pytest_cache/
+.DS_Store
+outputs/charts/*.png
+outputs/reports/*.txt
+outputs/reports/*.xlsx
+data/processed/*.csv
